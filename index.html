@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartSoil — IoT Soil Health Monitoring System</title>
+  <meta name="description" content="Real-time IoT soil monitoring using ESP32 sensors with AI-powered crop and fertilizer recommendations." />
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar">
+    <a href="/" class="nav-brand">
+      <span class="brand-icon">🌱</span>
+      <strong>SmartSoil</strong>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#architecture">Architecture</a></li>
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="/dashboard" class="btn btn-primary" style="padding:9px 22px;font-size:0.85rem;">Live Dashboard →</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="/static/images/hero_bg.png" alt="Smart Farm Background" />
+    </div>
+    <div class="hero-content fade-in">
+      <div class="hero-badge fade-in delay-1">
+        <span>🛰</span> IoT-Powered Precision Agriculture
+      </div>
+      <h1 class="fade-in delay-2">
+        Monitor Soil Health<br />
+        <span class="gradient-text">In Real-Time</span>
+      </h1>
+      <p class="hero-sub fade-in delay-3">
+        An ESP32-powered smart system that continuously captures soil temperature, moisture, humidity,
+        and NPK values — delivering live insights and AI crop recommendations.
+      </p>
+      <div class="hero-actions fade-in delay-4">
+        <a href="/dashboard" class="btn btn-primary">🌿 Open Dashboard</a>
+        <a href="#features" class="btn btn-outline">Learn More</a>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-chip glass-card">
+        <span class="stat-icon">🌡</span>
+        <div>
+          <div class="stat-val">±0.5°C</div>
+          <div class="stat-lbl">Temp Accuracy</div>
+        </div>
+      </div>
+      <div class="stat-chip glass-card">
+        <span class="stat-icon">💧</span>
+        <div>
+          <div class="stat-val">Real-Time</div>
+          <div class="stat-lbl">Moisture Data</div>
+        </div>
+      </div>
+      <div class="stat-chip glass-card">
+        <span class="stat-icon">🧪</span>
+        <div>
+          <div class="stat-val">N·P·K</div>
+          <div class="stat-lbl">Soil Analysis</div>
+        </div>
+      </div>
+      <div class="stat-chip glass-card">
+        <span class="stat-icon">🤖</span>
+        <div>
+          <div class="stat-val">AI-Driven</div>
+          <div class="stat-lbl">Crop Advice</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Features ── -->
+  <section id="features" style="padding-top:80px;">
+    <div style="max-width:1200px;margin:0 auto;">
+      <span class="section-label">Why SmartSoil?</span>
+      <h2 class="section-title">Everything a Smart Farm Needs</h2>
+      <p class="section-sub">From raw sensor data to actionable insights — all in one unified platform.</p>
+
+      <div class="features-grid">
+        <div class="feature-card glass-card fade-in">
+          <span class="feature-icon">🌡</span>
+          <h3>Soil Temperature</h3>
+          <p>Monitor subsurface soil temperature in real-time to determine optimal planting conditions and detect stress periods.</p>
+        </div>
+        <div class="feature-card glass-card fade-in delay-1">
+          <span class="feature-icon">💧</span>
+          <h3>Moisture Sensing</h3>
+          <p>Capacitive soil moisture sensors provide accurate hydration levels, enabling precision irrigation and water-use efficiency.</p>
+        </div>
+        <div class="feature-card glass-card fade-in delay-2">
+          <span class="feature-icon">🌤</span>
+          <h3>Ambient Monitoring</h3>
+          <p>DHT11 captures environmental air temperature and humidity, providing full atmospheric context for crop health analysis.</p>
+        </div>
+        <div class="feature-card glass-card fade-in delay-3">
+          <span class="feature-icon">🧪</span>
+          <h3>NPK Analysis</h3>
+          <p>RS485-based NPK sensor measures Nitrogen, Phosphorus, and Potassium levels essential for targeted fertilization plans.</p>
+        </div>
+        <div class="feature-card glass-card fade-in delay-4">
+          <span class="feature-icon">📊</span>
+          <h3>Live Dashboard</h3>
+          <p>Interactive Chart.js visualizations with historical trends, helping stakeholders make fast, data-driven decisions.</p>
+        </div>
+        <div class="feature-card glass-card fade-in">
+          <span class="feature-icon">🤖</span>
+          <h3>AI Recommendations</h3>
+          <p>Our intelligent advisory engine analyzes real-time NPK and moisture data to suggest optimal crops and fertilizer schedules.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Architecture ── -->
+  <section id="architecture">
+    <div style="max-width:1200px;margin:0 auto;text-align:center;">
+      <span class="section-label">System Design</span>
+      <h2 class="section-title">How It Works</h2>
+      <p class="section-sub" style="margin:0 auto 16px;">A seamless pipeline from physical soil sensors to your browser.</p>
+
+      <div class="arch-flow">
+        <div class="arch-node glass-card">
+          <div class="node-icon">🔬</div>
+          <span class="node-label">Sensors</span>
+        </div>
+        <span class="arch-arrow">→</span>
+        <div class="arch-node glass-card">
+          <div class="node-icon">📡</div>
+          <span class="node-label">ESP32</span>
+        </div>
+        <span class="arch-arrow">→</span>
+        <div class="arch-node glass-card">
+          <div class="node-icon">📶</div>
+          <span class="node-label">WiFi / HTTP</span>
+        </div>
+        <span class="arch-arrow">→</span>
+        <div class="arch-node glass-card">
+          <div class="node-icon">🐍</div>
+          <span class="node-label">Flask API</span>
+        </div>
+        <span class="arch-arrow">→</span>
+        <div class="arch-node glass-card">
+          <div class="node-icon">🗄</div>
+          <span class="node-label">SQLite DB</span>
+        </div>
+        <span class="arch-arrow">→</span>
+        <div class="arch-node glass-card">
+          <div class="node-icon">📊</div>
+          <span class="node-label">Dashboard</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Impact ── -->
+  <section id="impact">
+    <div style="max-width:1200px;margin:0 auto;">
+      <span class="section-label">Real-World Benefits</span>
+      <h2 class="section-title">Impact on Agriculture</h2>
+
+      <div class="features-grid" style="margin-top:40px;">
+        <div class="feature-card glass-card">
+          <span class="feature-icon">🌱</span>
+          <h3>Boost Crop Yield</h3>
+          <p>Optimized soil conditions lead to up to 30% increase in crop productivity through precision inputs.</p>
+        </div>
+        <div class="feature-card glass-card">
+          <span class="feature-icon">💧</span>
+          <h3>Save Water</h3>
+          <p>Soil moisture alerts prevent over-irrigation, reducing water consumption significantly.</p>
+        </div>
+        <div class="feature-card glass-card">
+          <span class="feature-icon">🧪</span>
+          <h3>Smart Fertilization</h3>
+          <p>NPK-based recommendations prevent over-application of chemicals, saving cost and protecting soil health.</p>
+        </div>
+        <div class="feature-card glass-card">
+          <span class="feature-icon">👨‍🌾</span>
+          <h3>Affordable for All</h3>
+          <p>Low-cost ESP32-based system makes IoT agriculture accessible to smallholder and subsistence farmers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section style="text-align:center;padding:60px 48px 100px;">
+    <div class="glass-card" style="max-width:680px;margin:0 auto;padding:56px 48px;">
+      <h2 style="font-size:2.2rem;margin-bottom:16px;">Ready to Monitor Your Soil?</h2>
+      <p style="color:var(--text-secondary);margin-bottom:32px;">Access the live dashboard and start making data-driven farming decisions today.</p>
+      <a href="/dashboard" class="btn btn-primary" style="font-size:1rem;padding:16px 40px;">🌿 Open Live Dashboard</a>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <span class="footer-brand">🌱 SmartSoil</span>
+    <p>© 2025 Smart Soil Monitoring System · ESP32 + Flask · KG Hackathon</p>
+    <p style="font-size:0.75rem;color:var(--text-muted);">IoT · Precision Agriculture · Real-Time Analytics</p>
+  </footer>
+
+</body>
+</html>
